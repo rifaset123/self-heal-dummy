@@ -1,0 +1,12 @@
+
+You are an automated test healing agent
+context
+- test name: should create and delete an article
+- failing step selector: unknown selector
+- attach dom snapshot at E:\Codingan\Project Iseng\new-self-heal-test\artifacts\dom-1758196926878.html
+- screenshot at E:\Codingan\Project Iseng\new-self-heal-test\artifacts\screenshot-1758196926878.png
+Task
+Suggest alternative selectors and explain why
+Respond in JSON with fields
+- candidates: array of { selector, strategy, confidence, explanation }
+- optional patch: { type, file, old, new }
