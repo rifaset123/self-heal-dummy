@@ -1,5 +1,4 @@
 import { test, expect } from '@playwright/test';
-import Healer from '../utils/healer'
 
 const URL = 'https://conduit.bondaracademy.com/';
 const TEST_USER = {
@@ -19,9 +18,9 @@ test.describe('Article Management', () => {
     await expect(page).toHaveURL(`${URL}login`);
 
     // Fill login form
-    await page.getByRole('textbox', { name: 'Email' }).fill(TEST_USER.email);
+    await page.getByRole('textbox', { name: 'Emaile' }).fill(TEST_USER.email);
     await page.getByRole('textbox', { name: 'Password' }).fill(TEST_USER.password);
-    await page.getByRole('button', { name: 'Log in' }).click();
+    await page.getByRole('button', { name: 'Sign in' }).click();
 
     // Verify successful login
     await expect(page.locator('nav')).toContainText(TEST_USER.username);
